@@ -1,4 +1,4 @@
-# Snipe Rewards
+# Prediction Market Rewards Skill
 
 Live reward data from **Polymarket**, **Kalshi**, and **Limitless** — designed for AI agents and bots that farm prediction market incentives.
 
@@ -57,14 +57,14 @@ The skill teaches your AI agent the full API — endpoints, response shapes, pla
 
 **Cursor:**
 ```bash
-git clone https://github.com/recallnet/snipe-rewards.git
-cp -r snipe-rewards ~/.cursor/skills/snipe-rewards
+git clone https://github.com/recallnet/skills-pred-market-rewards.git
+cp -r skills-pred-market-rewards ~/.cursor/skills/pred-market-rewards
 ```
 
 **Claude Code:**
 ```bash
-git clone https://github.com/recallnet/snipe-rewards.git
-cp snipe-rewards/SKILL.md CLAUDE.md
+git clone https://github.com/recallnet/skills-pred-market-rewards.git
+cp skills-pred-market-rewards/SKILL.md CLAUDE.md
 ```
 
 **Any other agent:** Add `SKILL.md` to your project root or system prompt.
