@@ -102,7 +102,7 @@ This API and skill give your agent the radar to find those opportunities. Pair i
 
 ## Dashboard
 
-Explore the data visually at [sponsored-rewards-tracker.vercel.app](https://sponsored-rewards-tracker.vercel.app).
+Explore the data visually at [recall.network/pm-reward-tracker](https://recall.network/pm-reward-tracker).
 
 ## Related
 
