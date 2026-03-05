@@ -1,6 +1,6 @@
 # Prediction Market Rewards Skill
 
-Live reward data from **Polymarket**, **Kalshi**, and **Limitless** — designed for AI agents and bots that farm prediction market incentives.
+Live reward data from **Polymarket**, **Kalshi**, and **Limitless** designed for AI agents and bots that farm prediction market incentives.
 
 This skill and API give your agent everything it needs to find and act on those rewards across prediction markets.
 
@@ -51,7 +51,7 @@ curl -s https://sponsored-rewards-tracker.vercel.app/api/kalshi/incentives | jq 
 
 ### Install the Claude Skill
 
-The skill teaches your AI agent the full API — endpoints, response shapes, platform details — so it can query reward data conversationally.
+The skill teaches your AI agent the full API to query prediction market reward data conversationally.
 
 **Cursor:**
 ```bash
