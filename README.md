@@ -8,8 +8,8 @@ This skill and API give your agent everything it needs to find and act on those 
 
 A public REST API and a Claude/Cursor skill that surfaces:
 
-| Platform | What's Tracked | Current Flow |
-|----------|---------------|-------------|
+| Platform | What's Tracked | 
+|----------|---------------|
 | **Polymarket** | Sponsored rewards, LP rewards, Maker rebates | 
 | **Kalshi** | Volume incentives, Liquidity incentives | 
 | **Limitless** | LP rewards (USDC), Points (seasons) | 
@@ -92,7 +92,7 @@ Explore the data visually at [recall.network/pm-reward-tracker](https://recall.n
 
 ## Related
 
-- [Polymarket CLI](https://github.com/Polymarket/polymarket-cli) — Place orders
+- [Polymarket CLI](https://github.com/Polymarket/polymarket-cli) 
 
 ## License
 
