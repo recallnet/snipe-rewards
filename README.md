@@ -2,19 +2,17 @@
 
 Live reward data from **Polymarket**, **Kalshi**, and **Limitless** — designed for AI agents and bots that farm prediction market incentives.
 
-There's $200K+/day flowing to liquidity providers across prediction markets. This skill and API give your agent everything it needs to find and act on those rewards.
+This skill and API give your agent everything it needs to find and act on those rewards across prediction markets.
 
 ## What You Get
 
-A public REST API and a Claude/Cursor skill that surface:
+A public REST API and a Claude/Cursor skill that surfaces:
 
 | Platform | What's Tracked | Current Flow |
 |----------|---------------|-------------|
-| **Polymarket** | Sponsored rewards, LP rewards, Maker rebates | $170K+/day across 3 streams |
-| **Kalshi** | Volume incentives, Liquidity incentives | $1.43M paid out, 495 active programs |
-| **Limitless** | LP rewards (USDC), Points (seasons) | $4–6K/day + 335K pts/day |
-
-All data is live — sourced from on-chain Polygon events and platform APIs. Nothing estimated or mocked.
+| **Polymarket** | Sponsored rewards, LP rewards, Maker rebates | 
+| **Kalshi** | Volume incentives, Liquidity incentives | 
+| **Limitless** | LP rewards (USDC), Points (seasons) | 
 
 ## Quick Start
 
@@ -88,26 +86,13 @@ Base URL: `https://sponsored-rewards-tracker.vercel.app`
 | `GET /api/limitless/points` | Limitless points — season totals, daily average, top earners |
 | `GET /api/kalshi/incentives` | Kalshi programs — volume + liquidity incentives, active/paid-out, market links |
 
-All responses are JSON. Cached at the CDN edge (60s fresh, 5min stale-while-revalidate). Append `?force=1` to bypass.
-
-Full response shapes and field documentation are in [`SKILL.md`](./SKILL.md).
-
-## Why This Exists
-
-Prediction markets pay people to provide liquidity. The top markets are saturated with professional market makers. But there are thousands of smaller markets — each paying $5, $20, $50/day — where nobody's claiming the rewards because no human can work them all.
-
-An agent can. 200 markets × $10/day = $60K/month.
-
-This API and skill give your agent the radar to find those opportunities. Pair it with the [Polymarket CLI](https://github.com/Polymarket/polymarket-cli) for execution and you have a complete reward farming stack.
-
 ## Dashboard
 
 Explore the data visually at [recall.network/pm-reward-tracker](https://recall.network/pm-reward-tracker).
 
 ## Related
 
-- [PM-Rewards-Tracker](https://github.com/recallnet/sponsored-rewards-tracker) — Full source: dashboard, API, on-chain indexers, MCP server
-- [Polymarket CLI](https://github.com/Polymarket/polymarket-cli) — Place orders, check reward scoring, view earnings
+- [Polymarket CLI](https://github.com/Polymarket/polymarket-cli) — Place orders
 
 ## License
 
