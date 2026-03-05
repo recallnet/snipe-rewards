@@ -1,6 +1,6 @@
 # Prediction Market Rewards Skill
 
-Live reward data from **Polymarket**, **Kalshi**, and **Limitless** designed for AI agents and bots that farm prediction market incentives.
+Live reward data from **Polymarket**, **Kalshi**, and **Limitless**.
 
 This skill and API give your agent everything it needs to find and act on those rewards across prediction markets.
 
