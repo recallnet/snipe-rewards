@@ -75,7 +75,7 @@ Once installed, your agent can handle queries like:
 
 ## API Reference
 
-Base URL: `https://sponsored-rewards-tracker.vercel.app`
+Base URL: `https://recall.network/pm-reward-tracker`
 
 | Endpoint | Description |
 |----------|-------------|
